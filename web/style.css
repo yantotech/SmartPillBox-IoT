@@ -1,0 +1,29 @@
+.nav-btn {
+  padding: 8px 16px; border-radius: 8px; background-color: rgba(255,255,255,0.15);
+  color: white; margin: 0 4px; font-weight: 500; transition: all .3s;
+}
+.nav-btn:hover { background-color: rgba(255,255,255,0.25); }
+.nav-btn.active { background: white; color: #1e3a8a; }
+
+.card {
+  background: white; border-radius: 1rem; padding: 1.5rem;
+  border: 1px solid #dbeafe; box-shadow: 0 4px 6px rgba(0,0,0,.05);
+}
+.section-title { font-size: 1.25rem; font-weight: 700; color: #1e293b; margin-bottom: 1rem; }
+
+.status-box { background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: .75rem; padding: 1rem; }
+.label { color:#047857; font-weight: 500; }
+.value { font-size: 1.25rem; font-weight: 700; color: #111827; }
+
+.btn-danger, .btn-secondary {
+  flex:1; color:white; padding:.75rem; border-radius:.75rem; font-weight:600; transition:all .3s;
+}
+.btn-danger { background: linear-gradient(to right,#dc2626,#b91c1c); }
+.btn-secondary { background: linear-gradient(to right,#4b5563,#374151); }
+.btn-danger:hover, .btn-secondary:hover { transform: scale(1.05); }
+
+.input {
+  width:100%; padding:.6rem .75rem; border:2px solid #dbeafe; border-radius:.5rem; margin-bottom:.5rem;
+}
+.toast { position:fixed; top:1rem; right:1rem; background:#22c55e; color:#fff; padding:1rem 1.25rem; border-radius:.5rem; font-weight:500; animation:fadeOut 3s forwards; }
+@keyframes fadeOut { 0%,80%{opacity:1} 100%{opacity:0} }

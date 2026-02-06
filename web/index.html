@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <title>AutoPill Box</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-blue-50 font-sans">
+<header class="bg-gradient-to-r from-blue-600 to-blue-700 text-white p-4 shadow-lg flex justify-between items-center">
+  <h1 class="text-2xl font-bold">AutoPill Box</h1>
+  <nav>
+    <a href="index.html" class="nav-btn active">Home</a>
+    <a href="history.html" class="nav-btn">History</a>
+  </nav>
+</header>
+
+<main class="p-4 space-y-6 max-w-6xl mx-auto">
+  <!-- Status Sistem -->
+  <section class="card">
+    <h2 class="section-title">Status Sistem</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
+      <div class="status-box">
+        <div class="label">Mode</div>
+        <div id="mode-status" class="value">Normal</div>
+      </div>
+      <div class="status-box">
+        <div class="label">Pintu</div>
+        <div id="door-status" class="value">Tertutup</div>
+      </div>
+      <div class="status-box">
+        <div class="label">Buzzer</div>
+        <div id="buzzer-status" class="value">Off</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kompartemen -->
+  <section class="card">
+    <h2 class="section-title">Kompartemen Obat</h2>
+    <div id="compartments" class="space-y-4"></div>
+  </section>
+
+  <!-- Manajemen -->
+  <section class="card">
+    <h2 class="section-title">Manajemen</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+      <button id="reset-btn" class="btn-danger">Reset Resep</button>
+      <button id="mode-toggle" class="btn-secondary">Ganti Mode</button>
+      <button id="buzzer-toggle" class="btn-secondary">Toggle Buzzer</button>
+    </div>
+  </section>
+</main>
+
+<div id="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>
